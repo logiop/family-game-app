@@ -106,3 +106,7 @@ I nomi da toccare all'ingresso sono in `public/telefono.js` (`FAMIGLIA`). In `li
 Aprite `lib/contenuti.js` e aggiungete le vostre domande, le frasi e le parole da disegnare. In "Quanto mi conosci?" scrivete `{nome}` dove va il nome della persona di turno. Poi riavviate.
 
 Il codice QR usa [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator) di Kazuhiko Arase (licenza MIT). I caratteri sono Unbounded e Outfit (licenza SIL Open Font).
+
+## Licenza
+
+Il gioco è distribuito con [licenza MIT](LICENSE): potete usarlo, modificarlo e ripubblicarlo liberamente. Three.js, qrcode-generator e i caratteri mantengono le proprie licenze (quelle di Three.js e dei caratteri sono in `public/`).
